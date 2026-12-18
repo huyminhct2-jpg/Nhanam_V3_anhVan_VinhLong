@@ -45,7 +45,7 @@ bool triggerOTA = false; // Thêm cờ báo hiệu cập nhật OTA
 
 bool thresholdChanged = false; // Cờ báo hiệu có sự thay đổi ngưỡng từ App
 
-String firmwareURL = "https://raw.githubusercontent.com/huyminhct2-jpg/Nhanam_V3_Duong-3/main/Nhanam_V3/build/esp8266.esp8266.nodemcuv2/Nhanam_V3.ino.bin";
+String firmwareURL = "https://raw.githubusercontent.com/huyminhct2-jpg/Nhanam_V3_anhVan_VinhLong/main/Nhanam_V3_anhVanVL/build/esp8266.esp8266.nodemcuv2/Nhanam_V3.ino.bin";
 
 bool kichAmRunning = false; // khai báo nút kích ẩm 
 
@@ -70,9 +70,9 @@ const unsigned long LCDResetInterval = 900000UL; // 15 phút  -> dùng reset LCD
 // =====================================================
 // ====== WIFI & OTA (CẤU HÌNH) =======================
 // =====================================================
-char auth[] = "oXxvuj7Y3t4vJHtTOHbVAH2dHTz-H0uz"; // Token Blynk 
-const char* ssid = "NHA NAM";                    // SSID WiFi
-const char* pass = "123456789@@";                // Mật khẩu WiFi
+char auth[] = "4EqJfqJXKqrZSevu5EIeSvQp8qCtxhuy"; // Token Blynk 
+const char* ssid = "VNPT _ THANH VAN";                    // SSID WiFi
+const char* pass = "0909553606";                // Mật khẩu WiFi
 
 // Thông tin cho OTA (web update)
 const char* host = "ESP";                        // Tên mDNS
@@ -81,7 +81,7 @@ const char* updateUsername = "admin";
 const char* updatePassword = "admin";            
 
 // Cấu hình IP tĩnh (nếu muốn dùng IP tĩnh)
-IPAddress staticIP(192,168,1,243);               
+IPAddress staticIP(192,168,1,245);               
 IPAddress gateway(192,168,1,1);                  
 IPAddress subnet(255,255,255,0);                 
 IPAddress dns1(8,8,8,8);                         
@@ -171,7 +171,7 @@ void setup() {
   lcd.clear();              // Xóa màn hình
   lcd.backlight();          // Bật đèn nền LCD
   lcd.setCursor(0, 0);      // Con trỏ cột 0, hàng 0
-  lcd.print("NAM SACH CAN THO");  // In dòng tiêu đề lên LCD
+  lcd.print("NAM SACH");  // In dòng tiêu đề lên LCD
   lcd.setCursor(0, 1);      // Dòng 2, cột 0
   lcd.print("IP:");         // In "IP:"
   lcd.setCursor(3, 1);      // Cột 3 (để in IP kế bên)
